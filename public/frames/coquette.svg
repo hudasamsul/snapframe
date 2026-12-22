@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" fill="none">
+  <defs>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe4ee"/><stop offset=".5" stop-color="#e99ab6"/><stop offset="1" stop-color="#c7678d"/></linearGradient>
+    <pattern id="pearls" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="3.2" fill="#fffafd" stroke="#d88ba6" stroke-width="1.5"/></pattern>
+  </defs>
+  <rect x="32" y="32" width="1136" height="1536" rx="54" stroke="#c86f91" stroke-width="8"/>
+  <rect x="50" y="50" width="1100" height="1500" rx="43" stroke="url(#pearls)" stroke-width="16"/>
+  <g transform="translate(100 105)"><path d="M42 48C5 4 1 0 1 0c48-3 82 18 94 50-20 17-42 19-53-2Z" fill="url(#ribbon)" stroke="#bd6484" stroke-width="4"/><path d="M94 50C128 4 141 0 141 0c-3 48-26 78-58 91-15-21-14-42 11-41Z" fill="url(#ribbon)" stroke="#bd6484" stroke-width="4"/><path d="m79 68-19 72 42-37 15 60 11-92" fill="#e99ab6" stroke="#bd6484" stroke-width="4" stroke-linejoin="round"/><circle cx="91" cy="51" r="14" fill="#fff5f8" stroke="#bd6484" stroke-width="4"/></g>
+  <g transform="translate(960 105) scale(-1 1)"><path d="M42 48C5 4 1 0 1 0c48-3 82 18 94 50-20 17-42 19-53-2Z" fill="url(#ribbon)" stroke="#bd6484" stroke-width="4"/><path d="M94 50C128 4 141 0 141 0c-3 48-26 78-58 91-15-21-14-42 11-41Z" fill="url(#ribbon)" stroke="#bd6484" stroke-width="4"/><path d="m79 68-19 72 42-37 15 60 11-92" fill="#e99ab6" stroke="#bd6484" stroke-width="4" stroke-linejoin="round"/><circle cx="91" cy="51" r="14" fill="#fff5f8" stroke="#bd6484" stroke-width="4"/></g>
+  <path d="M90 1460c35-38 70-38 105 0m810 0c35-38 70-38 105 0" stroke="#cb7894" stroke-width="5" stroke-linecap="round"/>
+  <path d="M590 1472c-27-20-48-40-25-57 13-9 25 2 31 13 6-11 18-22 31-13 23 17 2 37-25 57l-6 4Z" fill="#e99ab6" stroke="#bd6484" stroke-width="3"/>
+</svg>

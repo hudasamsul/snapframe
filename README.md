@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SnapFrame
 
-## Getting Started
+Photobooth yang berjalan langsung di browser. Ambil foto lewat kamera atau unggah dari perangkat, pilih template dan filter, lalu unduh hasilnya sebagai JPG.
 
-First, run the development server:
+Foto diproses di perangkat pengguna dan disimpan sementara di `sessionStorage`. Aplikasi ini tidak punya akun maupun server penyimpanan foto.
+
+## Fitur
+
+- Kamera dengan timer 5, 7, atau 10 detik
+- Unggah foto dari perangkat, maksimal 10 MB per file
+- 18 template, antara lain Polaroid Stack, Film Strip, Y2K Chrome, Retro OS, dan Arcade 8-Bit
+- 14 pilihan filter, antara lain B&W, Vintage, VHS Glitch, Thermal, dan Fisheye
+- Komposisi gambar akhir dengan Canvas API
+
+Unduh lintas perangkat lewat QR belum tersedia karena foto tidak dikirim ke server.
+
+## Menjalankan di komputer sendiri
 
 ```bash
+git clone https://github.com/hudasamsul/snapframe.git
+cd snapframe
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) dan izinkan akses kamera.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Perintah lain
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Perintah | Kegunaan |
+| :--- | :--- |
+| `npm run build` | Build produksi |
+| `npm run lint` | Pemeriksaan ESLint |
+| `npm run typecheck` | Pemeriksaan TypeScript |
+| `npm test` | Tes template dan filter |
 
-## Learn More
+## Struktur
 
-To learn more about Next.js, take a look at the following resources:
+```text
+src/app          Halaman: landing, photobooth, edit, result, download
+src/components   Komponen per halaman
+src/data         Definisi template dan filter
+src/hooks        Kamera, timer, dan sesi foto
+src/lib          Mesin canvas dan utilitas unduh
+public/frames    Aset SVG untuk frame
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Teknologi
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 16, React 19, TypeScript, Tailwind CSS 4, dan Framer Motion.
