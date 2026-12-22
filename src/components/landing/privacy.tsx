@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { CameraOff, DatabaseZap, LockKeyhole } from "lucide-react";
+import Link from "next/link";
 
 import { PageContainer } from "@/components/shared/page-container";
 
@@ -101,12 +102,12 @@ export function Privacy() {
             <div className="relative mt-12 border-t border-white/6 pt-6">
               <p className="text-xs leading-5 text-zinc-700">
                 For complete details, read our{" "}
-                <a
+                <Link
                   href="/privacy"
                   className="text-zinc-500 underline decoration-zinc-700 underline-offset-4 transition-colors hover:text-white"
                 >
                   privacy information
-                </a>
+                </Link>
                 .
               </p>
             </div>
